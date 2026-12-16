@@ -1,0 +1,396 @@
+student_id,school,sex,age,studytime,failures,absences,internet,schoolsup,G1,G2,G3,result,average_grade
+STU001,GP,M,21.0,2.0,0,2,no,no,9,10.0,15,Pass,11.33
+STU002,MS,M,20.0,3.0,0,5,yes,no,16,15.0,14,Pass,15.0
+STU003,MS,F,15.0,2.0,1,3,no,yes,13,16.0,14,Pass,14.33
+STU004,MS,F,19.0,2.0,0,7,yes,no,8,9.0,13,Pass,10.0
+STU005,MS,F,20.0,2.0,0,4,yes,yes,11,9.0,8,Below pass mark,9.33
+STU006,GP,F,21.0,3.0,0,1,no,yes,9,10.0,6,Below pass mark,8.33
+STU007,MS,M,18.0,4.0,0,4,no,yes,19,18.0,17,Pass,18.0
+STU008,GP,M,16.0,2.0,0,3,yes,no,12,7.0,10,Pass,9.67
+STU009,GP,F,20.0,3.0,0,3,yes,no,11,9.0,8,Below pass mark,9.33
+STU010,MS,F,19.0,2.0,0,5,no,no,10,10.0,12,Pass,10.67
+STU011,GP,M,21.0,4.0,0,6,no,no,15,14.0,15,Pass,14.67
+STU012,MS,M,16.0,4.0,0,1,yes,yes,12,9.0,6,Below pass mark,9.0
+STU013,MS,M,18.0,3.0,0,3,yes,yes,17,17.0,19,Pass,17.67
+STU014,MS,F,16.0,3.0,0,5,no,no,9,10.0,10,Pass,9.67
+STU015,MS,M,15.0,2.0,0,7,no,no,7,5.0,4,Below pass mark,5.33
+STU016,GP,M,18.0,3.0,0,3,yes,yes,16,17.0,14,Pass,15.67
+STU017,GP,F,19.0,2.0,1,4,no,yes,8,4.0,8,Below pass mark,6.67
+STU018,MS,M,21.0,2.0,1,6,no,no,14,15.0,13,Pass,14.0
+STU019,MS,M,18.0,2.0,0,3,yes,no,14,13.0,8,Below pass mark,11.67
+STU020,MS,M,18.0,2.0,0,0,yes,no,7,4.0,6,Below pass mark,5.67
+STU021,GP,F,18.0,2.0,0,7,no,yes,9,12.0,11,Pass,10.67
+STU022,MS,F,18.0,2.0,0,1,yes,no,11,12.0,15,Pass,12.67
+STU023,MS,F,17.0,3.0,0,6,no,yes,11,13.0,13,Pass,12.33
+STU024,GP,F,21.0,1.0,0,2,yes,yes,11,12.0,12,Pass,11.67
+STU025,MS,M,20.0,2.0,0,4,no,no,9,10.0,12,Pass,10.33
+STU026,MS,M,16.0,2.0,0,3,no,no,11,11.0,12,Pass,11.33
+STU027,MS,F,21.0,2.0,0,5,no,yes,14,15.0,16,Pass,15.0
+STU028,GP,M,20.0,2.0,0,0,yes,yes,15,15.0,18,Pass,16.0
+STU029,GP,M,19.0,2.0,1,4,yes,yes,7,6.0,4,Below pass mark,5.67
+STU030,MS,F,20.0,2.0,0,4,no,yes,10,10.0,12,Pass,10.67
+STU031,GP,F,19.0,2.0,0,2,yes,no,11,9.0,10,Pass,10.0
+STU032,GP,F,19.0,3.0,0,3,no,yes,8,8.0,4,Below pass mark,6.67
+STU033,GP,F,18.0,3.0,0,1,yes,no,15,16.0,19,Pass,16.67
+STU034,MS,M,17.0,2.0,2,5,no,no,9,10.0,11,Pass,10.0
+STU035,MS,M,15.0,2.0,1,5,yes,yes,11,13.0,17,Pass,13.67
+STU036,GP,F,21.0,4.0,0,4,yes,yes,13,13.0,12,Pass,12.67
+STU037,MS,M,17.0,2.0,0,2,no,yes,14,14.0,12,Pass,13.33
+STU038,GP,F,18.0,2.0,0,5,yes,yes,14,14.0,20,Pass,16.0
+STU039,MS,F,21.0,4.0,2,3,no,yes,13,18.0,15,Pass,15.33
+STU040,GP,F,17.0,2.0,0,4,yes,no,10,7.0,5,Below pass mark,7.33
+STU041,MS,M,20.0,3.0,0,6,no,yes,13,18.0,20,Pass,17.0
+STU042,GP,M,17.0,2.0,1,8,no,yes,8,7.0,6,Below pass mark,7.0
+STU043,GP,F,18.0,2.0,0,4,no,yes,10,10.0,11,Pass,10.33
+STU044,GP,M,20.0,3.0,0,1,yes,no,15,16.0,13,Pass,14.67
+STU045,GP,F,21.0,2.0,0,7,yes,no,11,13.0,9,Below pass mark,11.0
+STU046,MS,F,18.0,2.0,0,1,yes,no,11,11.0,10,Pass,10.67
+STU047,GP,F,20.0,2.0,0,4,yes,no,13,14.0,16,Pass,14.33
+STU048,MS,M,16.0,2.0,1,2,no,yes,11,14.0,14,Pass,13.0
+STU049,GP,M,17.0,3.0,0,4,no,yes,10,16.0,19,Pass,15.0
+STU050,MS,F,21.0,2.0,0,7,no,no,9,10.0,10,Pass,9.67
+STU051,GP,M,21.0,3.0,0,4,yes,no,14,16.0,17,Pass,15.67
+STU052,MS,F,19.0,2.0,0,6,no,yes,13,13.0,11,Pass,12.33
+STU053,GP,F,16.0,2.0,0,6,yes,yes,10,14.0,11,Pass,11.67
+STU054,GP,F,18.0,2.0,0,5,yes,yes,15,15.0,12,Pass,14.0
+STU055,MS,F,18.0,2.0,0,3,yes,yes,11,12.0,10,Pass,11.0
+STU056,MS,M,17.0,3.0,2,2,no,no,3,1.0,5,Below pass mark,3.0
+STU057,MS,F,18.0,2.0,0,4,no,yes,9,4.0,1,Below pass mark,4.67
+STU058,GP,F,19.0,2.0,0,3,no,yes,7,12.0,10,Pass,9.67
+STU059,GP,F,16.0,1.0,0,1,no,yes,13,16.0,20,Pass,16.33
+STU060,MS,F,17.0,3.0,0,4,no,no,14,16.0,15,Pass,15.0
+STU061,MS,M,20.0,2.0,0,4,no,no,11,9.0,11,Pass,10.33
+STU062,GP,F,19.0,2.0,1,3,no,no,2,0.0,0,Below pass mark,0.67
+STU063,GP,F,15.0,2.0,0,5,no,yes,7,7.0,5,Below pass mark,6.33
+STU064,GP,M,15.0,1.0,0,6,yes,no,10,11.0,13,Pass,11.33
+STU065,MS,F,18.0,4.0,0,4,yes,no,8,11.0,6,Below pass mark,8.33
+STU066,MS,F,17.0,4.0,1,3,no,yes,14,14.0,14,Pass,14.0
+STU067,GP,M,17.0,1.0,0,0,yes,no,10,13.0,13,Pass,12.0
+STU068,MS,M,20.0,2.0,1,3,no,yes,9,10.0,8,Below pass mark,9.0
+STU069,GP,M,19.0,3.0,0,4,no,no,12,13.0,13,Pass,12.67
+STU070,GP,F,15.0,2.0,0,5,no,yes,8,11.0,13,Pass,10.67
+STU071,MS,F,15.0,2.0,0,5,no,no,8,7.0,7,Below pass mark,7.33
+STU072,MS,M,19.0,2.0,0,3,no,no,5,6.0,9,Below pass mark,6.67
+STU073,MS,F,20.0,3.0,0,5,no,yes,12,11.0,13,Pass,12.0
+STU074,GP,F,19.0,4.0,0,6,no,no,14,13.0,17,Pass,14.67
+STU075,MS,F,20.0,3.0,0,3,yes,no,11,15.0,14,Pass,13.33
+STU076,MS,F,20.0,3.0,0,4,yes,no,11,14.0,15,Pass,13.33
+STU077,GP,M,18.0,2.0,0,3,no,no,8,10.0,8,Below pass mark,8.67
+STU078,MS,M,15.0,4.0,0,4,yes,no,14,17.0,19,Pass,16.67
+STU079,GP,F,17.0,1.0,1,8,no,no,1,2.0,0,Below pass mark,1.0
+STU080,GP,F,20.0,2.0,0,5,no,no,8,11.0,13,Pass,10.67
+STU081,GP,F,18.0,2.0,1,3,no,no,7,6.0,5,Below pass mark,6.0
+STU082,GP,M,16.0,3.0,1,3,no,yes,9,9.0,8,Below pass mark,8.67
+STU083,MS,M,19.0,2.0,1,2,yes,no,10,11.0,11,Pass,10.67
+STU084,GP,M,16.0,1.0,0,1,no,yes,9,7.0,6,Below pass mark,7.33
+STU085,MS,F,16.0,1.0,1,8,yes,no,9,8.0,6,Below pass mark,7.67
+STU086,MS,F,15.0,2.0,0,4,yes,no,15,13.0,12,Pass,13.33
+STU087,GP,F,21.0,2.0,0,3,no,yes,15,17.0,16,Pass,16.0
+STU088,GP,F,19.0,2.0,0,2,yes,no,13,12.0,14,Pass,13.0
+STU089,MS,F,16.0,2.0,0,3,yes,yes,15,16.0,15,Pass,15.33
+STU090,MS,F,20.0,3.0,0,5,yes,no,17,19.0,18,Pass,18.0
+STU091,MS,F,15.0,4.0,2,6,no,yes,11,11.0,12,Pass,11.33
+STU092,MS,M,19.0,2.0,0,5,no,yes,7,7.0,9,Below pass mark,7.67
+STU093,GP,F,18.0,4.0,0,1,yes,yes,16,17.0,17,Pass,16.67
+STU094,GP,M,21.0,3.0,1,8,yes,no,7,8.0,14,Pass,9.67
+STU095,GP,M,18.0,3.0,0,0,yes,no,18,20.0,18,Pass,18.67
+STU096,GP,M,17.0,3.0,0,2,no,no,17,15.0,19,Pass,17.0
+STU097,GP,M,19.0,2.0,0,5,yes,yes,9,10.0,11,Pass,10.0
+STU098,GP,F,15.0,4.0,0,6,yes,no,10,8.0,11,Pass,9.67
+STU099,MS,M,18.0,2.0,0,5,no,no,9,13.0,13,Pass,11.67
+STU100,MS,F,17.0,2.0,1,2,no,no,9,5.0,8,Below pass mark,7.33
+STU101,GP,F,16.0,3.0,1,0,no,yes,14,15.0,12,Pass,13.67
+STU102,MS,M,16.0,1.0,0,3,no,yes,6,5.0,7,Below pass mark,6.0
+STU103,GP,M,18.0,3.0,0,2,no,no,15,14.0,15,Pass,14.67
+STU104,MS,M,20.0,2.0,0,5,no,yes,5,7.0,10,Pass,7.33
+STU105,MS,M,16.0,3.0,0,5,no,yes,16,18.0,17,Pass,17.0
+STU106,MS,F,20.0,1.0,1,3,yes,no,8,6.0,7,Below pass mark,7.0
+STU107,MS,F,19.0,2.0,0,2,yes,no,12,13.0,11,Pass,12.0
+STU108,MS,M,18.0,3.0,1,6,no,yes,10,11.0,10,Pass,10.33
+STU109,GP,M,21.0,3.0,0,6,yes,no,15,14.0,14,Pass,14.33
+STU110,MS,F,16.0,2.0,0,8,no,no,12,9.0,8,Below pass mark,9.67
+STU111,GP,M,15.0,3.0,0,3,yes,yes,17,19.0,18,Pass,18.0
+STU112,GP,M,18.0,2.0,0,6,no,no,6,8.0,5,Below pass mark,6.33
+STU113,GP,F,15.0,3.0,0,1,yes,yes,9,11.0,11,Pass,10.33
+STU114,MS,M,19.0,1.0,0,2,no,yes,6,5.0,9,Below pass mark,6.67
+STU115,GP,M,16.0,2.0,1,7,yes,yes,11,14.0,20,Pass,15.0
+STU116,MS,M,16.0,1.0,0,6,yes,yes,5,13.0,11,Pass,9.67
+STU117,MS,M,21.0,1.0,0,7,yes,no,17,18.0,16,Pass,17.0
+STU118,GP,F,18.0,2.0,3,3,no,no,6,8.0,8,Below pass mark,7.33
+STU119,GP,F,19.0,2.0,0,4,no,yes,15,14.0,16,Pass,15.0
+STU120,GP,M,16.0,2.0,0,5,no,yes,8,7.0,4,Below pass mark,6.33
+STU121,MS,M,19.0,3.0,3,3,yes,no,7,11.0,4,Below pass mark,7.33
+STU122,GP,M,20.0,3.0,0,1,no,no,14,19.0,20,Pass,17.67
+STU123,MS,F,19.0,2.0,0,8,yes,yes,9,9.0,13,Pass,10.33
+STU124,MS,M,18.0,2.0,0,6,no,no,10,9.0,13,Pass,10.67
+STU125,MS,F,17.0,2.0,0,4,no,no,16,14.0,14,Pass,14.67
+STU126,GP,F,18.0,1.0,0,3,yes,no,14,13.0,17,Pass,14.67
+STU127,GP,F,16.0,3.0,1,4,yes,no,12,12.0,11,Pass,11.67
+STU128,MS,M,18.0,3.0,1,2,no,yes,16,14.0,10,Pass,13.33
+STU129,GP,F,17.0,2.0,0,5,yes,no,5,4.0,4,Below pass mark,4.33
+STU130,MS,M,17.0,2.0,0,2,no,yes,12,14.0,17,Pass,14.33
+STU131,GP,F,17.0,4.0,0,5,yes,no,12,12.0,13,Pass,12.33
+STU132,MS,F,20.0,3.0,2,5,no,yes,13,12.0,10,Pass,11.67
+STU133,MS,F,20.0,3.0,2,3,no,yes,12,10.0,10,Pass,10.67
+STU134,GP,F,15.0,3.0,0,2,no,no,16,19.0,20,Pass,18.33
+STU135,GP,F,19.0,2.0,2,3,yes,no,6,4.0,4,Below pass mark,4.67
+STU136,MS,M,16.0,3.0,0,2,no,yes,14,14.0,15,Pass,14.33
+STU137,GP,F,16.0,3.0,1,3,yes,yes,14,16.0,17,Pass,15.67
+STU138,MS,M,17.0,3.0,0,4,yes,yes,16,17.0,20,Pass,17.67
+STU139,GP,F,17.0,2.0,2,1,no,yes,5,6.0,6,Below pass mark,5.67
+STU140,MS,F,16.0,3.0,0,2,no,yes,10,11.0,11,Pass,10.67
+STU141,MS,M,19.0,2.0,0,6,no,no,12,10.0,11,Pass,11.0
+STU142,GP,M,19.0,2.0,0,1,yes,no,15,14.0,16,Pass,15.0
+STU143,GP,M,21.0,1.0,0,3,yes,no,12,11.0,7,Below pass mark,10.0
+STU144,MS,F,15.0,2.0,0,6,yes,yes,15,9.0,12,Pass,12.0
+STU145,MS,F,15.0,4.0,0,4,yes,no,7,6.0,11,Pass,8.0
+STU146,MS,F,19.0,2.0,0,8,no,yes,10,10.0,10,Pass,10.0
+STU147,MS,F,18.0,1.0,1,2,yes,yes,10,10.0,11,Pass,10.33
+STU148,GP,M,20.0,2.0,0,3,no,no,12,12.0,11,Pass,11.67
+STU149,GP,M,18.0,1.0,0,3,no,yes,4,5.0,7,Below pass mark,5.33
+STU150,GP,M,16.0,2.0,0,5,no,no,14,15.0,13,Pass,14.0
+STU151,MS,F,15.0,4.0,0,5,no,no,14,18.0,19,Pass,17.0
+STU152,GP,M,16.0,2.0,0,4,yes,no,10,11.0,13,Pass,11.33
+STU153,GP,M,15.0,2.0,0,1,no,yes,15,17.0,15,Pass,15.67
+STU154,GP,M,18.0,2.0,0,3,yes,yes,6,5.0,3,Below pass mark,4.67
+STU155,GP,M,17.0,3.0,1,5,yes,no,9,10.0,9,Below pass mark,9.33
+STU156,GP,M,17.0,1.0,1,3,no,no,11,12.0,10,Pass,11.0
+STU157,MS,M,20.0,3.0,0,7,yes,yes,13,13.0,13,Pass,13.0
+STU158,GP,M,16.0,2.0,0,6,yes,no,10,7.0,5,Below pass mark,7.33
+STU159,GP,M,21.0,2.0,1,3,no,yes,9,6.0,9,Below pass mark,8.0
+STU160,MS,M,19.0,3.0,0,3,yes,no,11,12.0,12,Pass,11.67
+STU161,MS,F,19.0,2.0,1,5,no,yes,12,12.0,13,Pass,12.33
+STU162,MS,F,16.0,2.0,0,2,no,no,10,10.0,6,Below pass mark,8.67
+STU163,MS,F,21.0,2.0,0,1,no,yes,13,12.0,11,Pass,12.0
+STU164,GP,M,19.0,2.0,0,4,yes,yes,6,7.0,11,Pass,8.0
+STU165,MS,M,20.0,2.0,0,4,yes,no,15,17.0,15,Pass,15.67
+STU166,MS,F,17.0,1.0,1,3,yes,no,16,20.0,20,Pass,18.67
+STU167,MS,M,15.0,4.0,0,6,no,no,14,11.0,20,Pass,15.0
+STU168,MS,M,20.0,1.0,0,4,no,yes,10,10.0,10,Pass,10.0
+STU169,GP,F,15.0,1.0,0,4,no,no,8,9.0,13,Pass,10.0
+STU170,GP,F,21.0,2.0,0,3,no,no,13,16.0,14,Pass,14.33
+STU171,MS,M,20.0,2.0,0,4,no,yes,9,14.0,13,Pass,12.0
+STU172,GP,F,18.0,2.0,2,8,yes,no,5,7.0,6,Below pass mark,6.0
+STU173,GP,M,18.0,2.0,0,4,yes,no,5,2.0,1,Below pass mark,2.67
+STU174,GP,F,17.0,4.0,0,3,no,no,14,14.0,15,Pass,14.33
+STU175,GP,M,18.0,4.0,2,1,yes,no,9,7.0,2,Below pass mark,6.0
+STU176,GP,M,19.0,1.0,0,4,yes,yes,9,7.0,5,Below pass mark,7.0
+STU177,MS,F,16.0,3.0,2,2,no,yes,9,13.0,16,Pass,12.67
+STU178,GP,F,20.0,2.0,0,0,yes,no,9,9.0,10,Pass,9.33
+STU179,MS,F,20.0,3.0,0,5,no,yes,13,12.0,14,Pass,13.0
+STU180,MS,F,17.0,2.0,0,4,no,no,8,11.0,16,Pass,11.67
+STU181,MS,M,20.0,3.0,0,2,yes,yes,12,13.0,9,Below pass mark,11.33
+STU182,MS,F,18.0,3.0,0,3,no,no,11,9.0,2,Below pass mark,7.33
+STU183,MS,F,16.0,3.0,0,3,yes,no,7,8.0,13,Pass,9.33
+STU184,MS,M,15.0,4.0,0,3,yes,yes,9,6.0,3,Below pass mark,6.0
+STU185,MS,M,18.0,2.0,0,5,no,yes,9,8.0,9,Below pass mark,8.67
+STU186,MS,F,18.0,3.0,0,2,no,no,10,11.0,7,Below pass mark,9.33
+STU187,MS,M,20.0,3.0,0,7,yes,yes,13,8.0,2,Below pass mark,7.67
+STU188,GP,M,17.0,1.0,0,4,no,no,9,11.0,11,Pass,10.33
+STU189,MS,M,18.0,3.0,0,5,yes,yes,12,13.0,15,Pass,13.33
+STU190,MS,M,16.0,2.0,0,6,no,no,10,12.0,10,Pass,10.67
+STU191,GP,F,21.0,2.0,0,3,yes,no,3,3.0,0,Below pass mark,2.0
+STU192,MS,F,16.0,2.0,0,6,no,yes,11,12.0,13,Pass,12.0
+STU193,GP,M,18.0,2.0,1,5,no,no,7,5.0,10,Pass,7.33
+STU194,MS,F,15.0,2.0,0,6,no,yes,11,9.0,5,Below pass mark,8.33
+STU195,GP,M,20.0,3.0,0,4,yes,yes,10,11.0,13,Pass,11.33
+STU196,MS,F,15.0,2.0,0,2,yes,yes,13,14.0,15,Pass,14.0
+STU197,MS,F,16.0,4.0,0,8,no,no,13,13.0,9,Below pass mark,11.67
+STU198,MS,F,15.0,2.0,3,3,yes,no,8,11.0,12,Pass,10.33
+STU199,GP,F,16.0,2.0,0,5,yes,yes,13,13.0,14,Pass,13.33
+STU200,GP,M,15.0,2.0,0,3,no,yes,9,10.0,10,Pass,9.67
+STU201,MS,M,18.0,3.0,0,6,yes,no,14,15.0,19,Pass,16.0
+STU202,MS,M,21.0,3.0,0,3,no,no,13,14.0,14,Pass,13.67
+STU203,MS,F,18.0,2.0,0,3,yes,no,8,9.0,13,Pass,10.0
+STU204,GP,F,16.0,3.0,1,5,yes,no,10,7.0,13,Pass,10.0
+STU205,MS,F,16.0,3.0,0,5,yes,yes,12,11.0,12,Pass,11.67
+STU206,GP,M,17.0,3.0,0,4,no,no,16,19.0,20,Pass,18.33
+STU207,GP,F,17.0,1.0,0,5,yes,no,9,9.0,8,Below pass mark,8.67
+STU208,MS,F,21.0,2.0,0,5,yes,yes,16,18.0,20,Pass,18.0
+STU209,GP,M,17.0,3.0,0,4,no,yes,14,15.0,12,Pass,13.67
+STU210,GP,F,17.0,3.0,1,5,yes,no,4,0.0,0,Below pass mark,1.33
+STU211,MS,M,19.0,2.0,0,3,no,no,8,6.0,6,Below pass mark,6.67
+STU212,GP,F,21.0,2.0,1,4,yes,yes,11,10.0,9,Below pass mark,10.0
+STU213,MS,M,15.0,2.0,0,4,yes,yes,7,6.0,5,Below pass mark,6.0
+STU214,MS,F,16.0,2.0,0,2,no,yes,12,11.0,14,Pass,12.33
+STU215,GP,F,20.0,1.0,0,4,yes,yes,14,14.0,14,Pass,14.0
+STU216,GP,F,21.0,2.0,1,2,yes,yes,8,7.0,2,Below pass mark,5.67
+STU217,GP,F,18.0,2.0,0,3,no,yes,15,14.0,17,Pass,15.33
+STU218,MS,F,18.0,4.0,1,6,no,no,15,11.0,15,Pass,13.67
+STU219,MS,M,18.0,2.0,0,6,no,yes,11,16.0,15,Pass,14.0
+STU220,GP,F,19.0,2.0,1,3,yes,no,9,13.0,16,Pass,12.67
+STU221,MS,M,20.0,2.0,0,4,yes,no,12,14.0,13,Pass,13.0
+STU222,MS,F,17.0,2.0,0,4,yes,no,12,12.0,10,Pass,11.33
+STU223,MS,M,15.0,3.0,1,3,no,no,6,4.0,2,Below pass mark,4.0
+STU224,MS,F,16.0,2.0,0,8,no,yes,11,17.0,20,Pass,16.0
+STU225,MS,F,18.0,2.0,0,2,yes,no,6,4.0,8,Below pass mark,6.0
+STU226,GP,F,16.0,2.0,0,4,no,no,10,14.0,16,Pass,13.33
+STU227,MS,F,20.0,2.0,1,7,no,yes,9,10.0,7,Below pass mark,8.67
+STU228,MS,F,16.0,4.0,1,6,yes,yes,6,11.0,6,Below pass mark,7.67
+STU229,GP,M,21.0,2.0,0,7,yes,yes,7,6.0,4,Below pass mark,5.67
+STU230,MS,M,18.0,3.0,0,4,yes,no,11,11.0,13,Pass,11.67
+STU231,GP,F,20.0,1.0,0,5,no,no,16,15.0,14,Pass,15.0
+STU232,MS,F,18.0,2.0,0,5,yes,yes,7,4.0,3,Below pass mark,4.67
+STU233,GP,F,17.0,3.0,0,6,yes,yes,12,13.0,12,Pass,12.33
+STU234,MS,F,19.0,2.0,2,5,yes,no,5,3.0,0,Below pass mark,2.67
+STU235,MS,F,20.0,2.0,0,6,yes,no,10,12.0,8,Below pass mark,10.0
+STU236,MS,F,17.0,2.0,0,1,yes,no,14,14.0,14,Pass,14.0
+STU237,GP,M,20.0,2.0,0,4,yes,no,12,13.0,11,Pass,12.0
+STU238,GP,M,15.0,3.0,1,4,no,yes,12,13.0,15,Pass,13.33
+STU239,GP,M,15.0,2.0,0,8,no,no,12,12.0,15,Pass,13.0
+STU240,MS,F,19.0,2.0,2,1,no,no,9,9.0,5,Below pass mark,7.67
+STU241,MS,M,15.0,3.0,1,3,no,no,4,5.0,1,Below pass mark,3.33
+STU242,GP,M,15.0,4.0,0,4,yes,yes,14,20.0,20,Pass,18.0
+STU243,MS,F,16.0,4.0,0,3,yes,yes,13,11.0,16,Pass,13.33
+STU244,GP,F,21.0,2.0,0,3,yes,no,12,11.0,9,Below pass mark,10.67
+STU245,MS,M,21.0,1.0,0,3,no,yes,13,13.0,15,Pass,13.67
+STU246,GP,M,20.0,1.0,1,4,no,yes,10,8.0,4,Below pass mark,7.33
+STU247,GP,M,21.0,2.0,0,6,no,no,13,10.0,8,Below pass mark,10.33
+STU248,GP,M,19.0,1.0,0,3,no,yes,6,3.0,5,Below pass mark,4.67
+STU249,MS,M,16.0,1.0,0,3,yes,yes,11,11.0,11,Pass,11.0
+STU250,MS,F,15.0,2.0,0,2,no,no,11,10.0,12,Pass,11.0
+STU251,GP,M,18.0,4.0,0,4,no,yes,13,14.0,15,Pass,14.0
+STU252,GP,M,18.0,2.0,1,4,yes,yes,13,10.0,10,Pass,11.0
+STU253,GP,F,18.0,1.0,0,4,no,yes,9,7.0,7,Below pass mark,7.67
+STU254,GP,F,16.0,4.0,1,1,yes,no,9,11.0,14,Pass,11.33
+STU255,GP,M,16.0,3.0,0,5,no,yes,8,10.0,10,Pass,9.33
+STU256,MS,F,21.0,3.0,1,8,yes,yes,9,6.0,8,Below pass mark,7.67
+STU257,MS,M,17.0,2.0,1,5,yes,yes,13,15.0,14,Pass,14.0
+STU258,MS,M,17.0,2.0,0,7,yes,no,8,7.0,8,Below pass mark,7.67
+STU259,MS,F,19.0,4.0,0,6,no,yes,14,12.0,10,Pass,12.0
+STU260,GP,M,19.0,2.0,1,1,yes,yes,2,4.0,0,Below pass mark,2.0
+STU261,MS,F,19.0,4.0,0,5,no,yes,11,13.0,12,Pass,12.0
+STU262,MS,F,15.0,2.0,1,7,no,no,11,6.0,6,Below pass mark,7.67
+STU263,GP,F,18.0,2.0,1,6,yes,yes,8,10.0,9,Below pass mark,9.0
+STU264,GP,M,17.0,3.0,2,6,no,no,5,4.0,5,Below pass mark,4.67
+STU265,MS,F,18.0,3.0,1,5,no,yes,9,8.0,6,Below pass mark,7.67
+STU266,MS,F,16.0,2.0,0,3,no,no,14,11.0,11,Pass,12.0
+STU267,MS,M,15.0,2.0,0,5,no,no,15,18.0,15,Pass,16.0
+STU268,GP,M,19.0,1.0,0,4,yes,yes,15,18.0,20,Pass,17.67
+STU269,MS,F,20.0,3.0,0,2,no,no,14,15.0,13,Pass,14.0
+STU270,GP,F,21.0,2.0,3,1,yes,yes,7,9.0,8,Below pass mark,8.0
+STU271,MS,M,15.0,1.0,0,1,yes,yes,13,18.0,15,Pass,15.33
+STU272,MS,M,18.0,4.0,0,8,yes,no,10,10.0,8,Below pass mark,9.33
+STU273,MS,F,21.0,4.0,1,2,yes,yes,8,6.0,6,Below pass mark,6.67
+STU274,MS,F,19.0,3.0,2,2,no,no,12,13.0,15,Pass,13.33
+STU275,MS,F,16.0,2.0,0,7,no,yes,14,16.0,14,Pass,14.67
+STU276,MS,F,15.0,2.0,3,2,yes,no,9,9.0,4,Below pass mark,7.33
+STU277,MS,M,16.0,1.0,1,8,yes,no,9,9.0,9,Below pass mark,9.0
+STU278,GP,F,16.0,1.0,0,4,no,no,8,13.0,14,Pass,11.67
+STU279,GP,M,21.0,2.0,0,5,no,no,8,8.0,7,Below pass mark,7.67
+STU280,MS,M,15.0,2.0,0,5,yes,yes,14,12.0,15,Pass,13.67
+STU281,GP,M,16.0,3.0,0,5,no,yes,15,9.0,5,Below pass mark,9.67
+STU282,GP,M,16.0,2.0,0,4,yes,no,8,11.0,8,Below pass mark,9.0
+STU283,GP,M,20.0,1.0,0,2,yes,yes,8,11.0,11,Pass,10.0
+STU284,MS,F,16.0,3.0,0,4,no,no,12,10.0,8,Below pass mark,10.0
+STU285,MS,M,16.0,3.0,0,2,yes,yes,15,17.0,18,Pass,16.67
+STU286,GP,F,19.0,3.0,0,3,no,no,11,11.0,11,Pass,11.0
+STU287,MS,M,17.0,3.0,0,7,yes,yes,9,9.0,9,Below pass mark,9.0
+STU288,MS,F,18.0,4.0,0,3,no,yes,16,15.0,20,Pass,17.0
+STU289,MS,M,20.0,2.0,0,5,no,no,13,13.0,11,Pass,12.33
+STU290,GP,M,19.0,3.0,0,6,yes,yes,10,12.0,12,Pass,11.33
+STU291,GP,F,21.0,2.0,1,1,yes,no,7,6.0,7,Below pass mark,6.67
+STU292,GP,F,19.0,2.0,1,4,yes,no,13,12.0,10,Pass,11.67
+STU293,MS,F,15.0,4.0,0,8,no,yes,9,7.0,8,Below pass mark,8.0
+STU294,GP,M,17.0,2.0,0,3,no,no,10,13.0,15,Pass,12.67
+STU295,MS,F,16.0,3.0,1,6,no,no,12,10.0,10,Pass,10.67
+STU296,MS,F,18.0,2.0,0,3,yes,no,11,13.0,15,Pass,13.0
+STU297,GP,F,18.0,1.0,0,5,no,no,13,11.0,10,Pass,11.33
+STU298,MS,M,18.0,1.0,0,8,yes,yes,5,1.0,1,Below pass mark,2.33
+STU299,GP,M,20.0,2.0,0,4,yes,no,11,10.0,15,Pass,12.0
+STU300,MS,M,21.0,3.0,0,4,no,no,13,14.0,15,Pass,14.0
+STU301,MS,F,19.0,3.0,1,6,no,yes,11,14.0,16,Pass,13.67
+STU302,MS,F,20.0,2.0,0,4,no,yes,13,15.0,14,Pass,14.0
+STU303,GP,M,15.0,1.0,0,2,yes,yes,6,7.0,7,Below pass mark,6.67
+STU304,GP,M,19.0,2.0,0,5,yes,yes,15,10.0,13,Pass,12.67
+STU305,MS,M,18.0,2.0,0,7,no,yes,12,13.0,13,Pass,12.67
+STU306,MS,M,18.0,2.0,0,4,yes,yes,13,10.0,7,Below pass mark,10.0
+STU307,GP,F,21.0,2.0,0,3,no,yes,9,8.0,6,Below pass mark,7.67
+STU308,MS,F,20.0,2.0,2,3,yes,no,8,12.0,11,Pass,10.33
+STU309,MS,M,16.0,2.0,0,2,yes,no,15,18.0,20,Pass,17.67
+STU310,GP,M,19.0,1.0,0,3,yes,yes,10,8.0,10,Pass,9.33
+STU311,GP,F,17.0,2.0,0,5,yes,yes,12,12.0,10,Pass,11.33
+STU312,MS,F,20.0,3.0,0,1,no,yes,13,15.0,15,Pass,14.33
+STU313,MS,F,16.0,2.0,0,5,no,yes,6,6.0,6,Below pass mark,6.0
+STU314,GP,M,15.0,3.0,0,3,yes,yes,11,11.0,7,Below pass mark,9.67
+STU315,GP,F,16.0,3.0,0,2,yes,yes,14,12.0,12,Pass,12.67
+STU316,GP,F,17.0,2.0,0,4,yes,yes,10,12.0,11,Pass,11.0
+STU317,GP,F,21.0,2.0,3,7,no,no,6,8.0,6,Below pass mark,6.67
+STU318,GP,F,19.0,2.0,0,8,no,no,11,10.0,8,Below pass mark,9.67
+STU319,GP,F,21.0,1.0,1,3,yes,yes,4,0.0,1,Below pass mark,1.67
+STU320,MS,F,15.0,1.0,0,2,yes,no,12,16.0,15,Pass,14.33
+STU321,MS,F,15.0,3.0,0,3,no,yes,8,7.0,5,Below pass mark,6.67
+STU322,GP,F,18.0,3.0,1,2,no,no,12,13.0,17,Pass,14.0
+STU323,MS,M,18.0,2.0,0,2,yes,no,11,9.0,8,Below pass mark,9.33
+STU324,MS,F,18.0,3.0,0,4,yes,no,11,10.0,7,Below pass mark,9.33
+STU325,GP,M,18.0,2.0,0,4,yes,yes,11,13.0,16,Pass,13.33
+STU326,MS,M,16.0,3.0,1,7,no,yes,13,13.0,16,Pass,14.0
+STU327,MS,M,19.0,2.0,0,6,yes,yes,13,15.0,13,Pass,13.67
+STU328,GP,M,17.0,2.0,2,1,no,yes,6,8.0,6,Below pass mark,6.67
+STU329,GP,M,15.0,3.0,3,6,yes,no,6,5.0,3,Below pass mark,4.67
+STU330,MS,F,20.0,2.0,0,1,no,yes,9,10.0,9,Below pass mark,9.33
+STU331,GP,M,18.0,2.0,1,1,no,no,5,7.0,3,Below pass mark,5.0
+STU332,MS,M,15.0,3.0,2,3,yes,no,11,14.0,11,Pass,12.0
+STU333,GP,M,20.0,2.0,0,5,yes,no,8,8.0,14,Pass,10.0
+STU334,GP,M,15.0,3.0,0,8,no,yes,10,10.0,9,Below pass mark,9.67
+STU335,GP,M,17.0,3.0,0,3,yes,yes,13,11.0,10,Pass,11.33
+STU336,MS,M,21.0,2.0,0,2,yes,yes,7,9.0,11,Pass,9.0
+STU337,GP,F,17.0,3.0,0,6,yes,yes,13,14.0,13,Pass,13.33
+STU338,GP,M,19.0,2.0,0,4,yes,yes,8,5.0,4,Below pass mark,5.67
+STU339,MS,M,19.0,4.0,0,3,no,no,10,10.0,8,Below pass mark,9.33
+STU340,MS,M,18.0,4.0,0,2,no,no,11,11.0,13,Pass,11.67
+STU341,MS,M,19.0,4.0,0,7,yes,no,10,9.0,10,Pass,9.67
+STU342,MS,M,20.0,4.0,0,3,no,yes,14,13.0,16,Pass,14.33
+STU343,GP,M,17.0,1.0,0,2,no,no,14,11.0,10,Pass,11.67
+STU344,GP,F,16.0,3.0,3,3,no,yes,9,10.0,12,Pass,10.33
+STU345,GP,F,16.0,3.0,0,8,yes,yes,13,12.0,13,Pass,12.67
+STU346,GP,F,19.0,2.0,1,5,no,yes,7,9.0,7,Below pass mark,7.67
+STU347,GP,M,16.0,2.0,0,3,yes,yes,10,10.0,11,Pass,10.33
+STU348,GP,F,19.0,2.0,0,5,no,yes,11,13.0,14,Pass,12.67
+STU349,GP,F,21.0,2.0,0,5,no,yes,11,9.0,10,Pass,10.0
+STU350,GP,M,17.0,3.0,0,8,no,yes,12,13.0,11,Pass,12.0
+STU351,MS,F,15.0,2.0,0,5,yes,no,6,8.0,8,Below pass mark,7.33
+STU352,GP,M,17.0,3.0,1,2,yes,yes,16,18.0,17,Pass,17.0
+STU353,GP,M,20.0,1.0,0,2,yes,no,6,6.0,8,Below pass mark,6.67
+STU354,MS,F,18.0,2.0,0,4,no,no,10,8.0,11,Pass,9.67
+STU355,GP,F,16.0,1.0,1,4,no,no,11,15.0,17,Pass,14.33
+STU356,GP,F,15.0,3.0,0,3,no,no,10,10.0,12,Pass,10.67
+STU357,GP,M,16.0,2.0,0,4,yes,no,14,12.0,15,Pass,13.67
+STU358,MS,F,20.0,2.0,1,6,no,no,5,5.0,8,Below pass mark,6.0
+STU359,MS,F,17.0,2.0,0,5,no,yes,9,10.0,9,Below pass mark,9.33
+STU360,GP,F,21.0,2.0,0,3,no,no,4,3.0,0,Below pass mark,2.33
+STU361,MS,F,15.0,3.0,0,4,no,yes,15,16.0,17,Pass,16.0
+STU362,GP,F,21.0,2.0,1,1,yes,no,6,8.0,11,Pass,8.33
+STU363,MS,M,16.0,3.0,1,6,yes,yes,8,8.0,5,Below pass mark,7.0
+STU364,MS,F,19.0,3.0,1,3,no,yes,12,15.0,12,Pass,13.0
+STU365,GP,M,20.0,4.0,0,8,no,no,14,14.0,14,Pass,14.0
+STU366,MS,M,16.0,2.0,1,2,no,no,12,11.0,9,Below pass mark,10.67
+STU367,GP,F,17.0,3.0,1,8,no,yes,12,16.0,18,Pass,15.33
+STU368,GP,F,15.0,1.0,0,2,no,no,12,14.0,14,Pass,13.33
+STU369,GP,F,19.0,4.0,0,8,no,no,11,12.0,14,Pass,12.33
+STU370,GP,M,18.0,2.0,2,2,no,no,7,4.0,4,Below pass mark,5.0
+STU371,GP,M,17.0,2.0,0,6,no,yes,13,11.0,11,Pass,11.67
+STU372,MS,M,16.0,1.0,0,2,yes,yes,12,9.0,6,Below pass mark,9.0
+STU373,MS,F,15.0,3.0,2,6,yes,no,11,11.0,9,Below pass mark,10.33
+STU374,GP,F,17.0,2.0,0,6,no,no,9,9.0,4,Below pass mark,7.33
+STU375,GP,M,15.0,4.0,0,4,no,yes,10,11.0,9,Below pass mark,10.0
+STU376,GP,M,19.0,1.0,1,2,no,yes,4,7.0,5,Below pass mark,5.33
+STU377,MS,M,19.0,3.0,0,8,yes,yes,10,7.0,8,Below pass mark,8.33
+STU378,GP,M,15.0,2.0,0,8,no,no,11,8.0,5,Below pass mark,8.0
+STU379,MS,M,16.0,2.0,0,1,yes,no,7,5.0,10,Pass,7.33
+STU380,GP,F,18.0,3.0,0,6,yes,yes,11,12.0,15,Pass,12.67
+STU381,MS,M,20.0,1.0,0,4,yes,no,12,13.0,11,Pass,12.0
+STU382,MS,F,20.0,2.0,0,5,no,no,14,12.0,8,Below pass mark,11.33
+STU383,GP,M,21.0,2.0,0,6,yes,yes,9,8.0,4,Below pass mark,7.0
+STU384,MS,M,15.0,1.0,0,2,yes,yes,12,13.0,14,Pass,13.0
+STU385,GP,F,18.0,2.0,2,5,no,yes,4,5.0,1,Below pass mark,3.33
+STU386,MS,F,18.0,2.0,0,8,yes,yes,9,12.0,12,Pass,11.0
+STU387,GP,M,15.0,2.0,0,2,no,yes,11,10.0,12,Pass,11.0
+STU388,GP,M,20.0,4.0,1,8,no,no,9,9.0,10,Pass,9.33
+STU389,GP,F,17.0,2.0,0,2,no,no,8,6.0,8,Below pass mark,7.33
+STU390,MS,M,18.0,1.0,0,8,no,no,11,14.0,11,Pass,12.0
+STU391,GP,F,15.0,3.0,1,3,yes,no,7,11.0,11,Pass,9.67
+STU392,MS,M,17.0,2.0,1,0,no,no,9,11.0,12,Pass,10.67
+STU393,GP,M,15.0,2.0,2,1,yes,yes,7,10.0,12,Pass,9.67
+STU394,MS,F,16.0,2.0,0,4,yes,no,12,15.0,17,Pass,14.67
+STU395,GP,F,16.0,3.0,0,2,no,yes,14,18.0,15,Pass,15.67

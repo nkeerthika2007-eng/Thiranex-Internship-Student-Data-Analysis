@@ -1,0 +1,15 @@
+THIRANEX INTERNSHIP — DATA CLEANING & VISUALIZATION
+Project: Student Academic Performance Analysis
+Prepared by: N.Keerthika
+
+Dataset disclosure: Synthetic educational data created for this task;
+not real student data and not the official UCI dataset.
+Raw rows: 401
+Rows after duplicate removal: 395
+Duplicates removed: 6
+Missing cells before imputation: 34
+Absence outliers capped using IQR: 17
+Missing cells after cleaning: 0
+Average final grade: 10.94/20
+Median final grade: 11.00/20
+Demonstration pass rate (G3 >= 10): 64.8%
